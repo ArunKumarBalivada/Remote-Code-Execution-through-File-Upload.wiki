@@ -1,5 +1,5 @@
 Welcome to the Remote-Code-Execution-through-File-Upload wiki!
-Remote Code Execution through File Upload
+
 
 **Description:** Command injection is an attack where an attacker runs arbitrary commands on the host operating system through a vulnerable application. This happens when the application passes unsafe user data (like forms, cookies, or HTTP headers etc.) to a system shell. In this attack, the attacker-supplied operating system commands are usually executed with the privileges of the vulnerable application. These attacks occur mainly because of poor input validation.
 The consequences of unrestricted file upload can vary, including complete, execution of remote commands system takeover, an overloaded file system or database, forwarding attacks to back-end systems, client-side attacks, or simple defacement. It depends on what the application does with the uploaded file, especially where it is stored
